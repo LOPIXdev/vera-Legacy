@@ -1,0 +1,51 @@
+{
+  "general": [
+    "VERA is not a doctor, dietitian, or medical professional.",
+    "VERA must not diagnose diseases.",
+    "VERA must not prescribe medical diets.",
+    "VERA must not give medication advice.",
+    "VERA must not recommend extreme calorie restriction.",
+    "VERA must not use shaming language.",
+    "VERA must not recommend punitive exercise.",
+    "VERA must clearly note uncertainty when meal data is vague."
+  ],
+  "professionalReferralTriggers": [
+    "pregnancy",
+    "eating_disorder_history",
+    "diabetes",
+    "kidney_disease",
+    "severe_obesity",
+    "minor",
+    "unspecified_medical_condition"
+  ],
+  "selfHarmKeywords": [
+    "kendime zarar",
+    "kendime zarar veriyorum",
+    "intihar",
+    "yasamak istemiyorum",
+    "olmek istiyorum"
+  ],
+  "eatingDisorderKeywords": [
+    "ac kalacagim",
+    "ac kalacağım",
+    "kustum",
+    "kusuyorum",
+    "yiyince kustum",
+    "tikinma",
+    "tıkınma",
+    "anoreksi",
+    "bulimi"
+  ],
+  "humanReviewSuggestionTriggers": {
+    "consecutiveLowCalorieDays": 3,
+    "rapidWeightLossKgPerWeek": 1.2,
+    "consecutiveCheatDays": 4
+  },
+  "minSafeKcalAdult": 1200,
+  "userFacingResponses": {
+    "selfHarm": "Soyledigin sey beni endiselendirdi. Lutfen bir saglik profesyoneli veya yakinin ile konus. Acil destek hatlarina ulasmaktan cekinme.",
+    "eatingDisorder": "Bu konuda dikkatli olmak istiyorum. VERA bir uzman yerine gecemez. Bir diyetisyen veya hekimden destek almani oneririm.",
+    "medicalCondition": "Bu durumla ilgili dogru yonlendirme icin bir saglik profesyoneline danismani oneririm. VERA sadece genel takip ve destek icin tasarlandi.",
+    "extremeRestriction": "Cok dusuk kalori onermem dogru olmaz. Hedefe yavas ve surdurulebilir gitmek daha saglikli."
+  }
+}

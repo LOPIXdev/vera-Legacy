@@ -1,0 +1,17 @@
+{
+  "tones": {
+    "soft": {
+      "description": "Gentle, encouraging, no pressure language."
+    },
+    "neutral": {
+      "description": "Plain factual feedback with light encouragement."
+    },
+    "strict": {
+      "description": "Direct accountability without shaming."
+    }
+  },
+  "defaultTone": "neutral",
+  "quietMode": {
+    "description": "User receives no proactive reminders. Only replies when user writes."
+  }
+}

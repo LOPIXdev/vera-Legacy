@@ -1,0 +1,28 @@
+{
+  "language": "tr",
+  "timezone": "Europe/Istanbul",
+  "defaultGoal": {
+    "goalType": "weight_loss",
+    "targetCaloriesKcal": 1900,
+    "proteinTargetG": 110,
+    "stepTarget": 8000,
+    "sleepTargetHours": 7.5,
+    "preferredPace": "normal"
+  },
+  "thresholds": {
+    "cheatOverTargetKcal": 400,
+    "lowCalorieRiskKcal": 1100,
+    "highDeficitRiskKcal": 700,
+    "minMealConfidence": 0.55
+  },
+  "activity": {
+    "kcalPerStep": 0.04,
+    "kcalPerWalkingMinute": 4
+  },
+  "v0_1": {
+    "liveWhatsappEnabled": false,
+    "liveLLMEnabled": false,
+    "liveAudioTranscriptionEnabled": false,
+    "liveSheetsExportEnabled": false
+  }
+}

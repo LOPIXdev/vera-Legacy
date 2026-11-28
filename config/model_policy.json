@@ -1,0 +1,25 @@
+{
+  "default_llm": "gemini-2.5-flash",
+  "cheap_llm": "gemini-2.5-flash-lite",
+  "deep_review_llm": "gemini-2.5-pro",
+  "use_pro_by_default": false,
+  "v0_1_live_llm_enabled": false,
+  "live_llm_default_enabled": false,
+  "food_photo_analysis_model": "gemini-2.5-flash",
+  "image_analysis_model": "gemini-2.5-flash",
+  "image_analysis_default_mode": "stub",
+  "image_analysis_live_default_enabled": false,
+  "voice_transcription_model": "gemini-2.5-flash",
+  "voice_transcription_default_mode": "stub",
+  "voice_transcription_live_default_enabled": false,
+  "notes": [
+    "Normal V0.1 tests and demos must not call live LLM APIs.",
+    "Gemini 2.5 Flash is the intended default production model for VERA.",
+    "Flash-Lite may later be used for cheap routing/classification.",
+    "Pro may later be used only for occasional deep dietitian-review reports.",
+    "Image analysis (Step 3D) uses stub/mock by default. Live mode requires explicit VERA_IMAGE_ANALYSIS_MODE=live and a valid GEMINI_API_KEY.",
+    "Live image analysis also requires real WhatsApp media download (not yet implemented).",
+    "Voice transcription (Step 3F) uses stub/mock by default. Live mode requires explicit VERA_VOICE_TRANSCRIPTION_MODE=live and a valid GEMINI_API_KEY.",
+    "Live voice transcription also requires real WhatsApp audio media download."
+  ]
+}

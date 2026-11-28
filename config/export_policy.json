@@ -1,0 +1,20 @@
+{
+  "v0_1_live_sheets_enabled": false,
+  "previewFormat": "csv",
+  "sheetsTabs": [
+    "daily_summary",
+    "meals",
+    "weight",
+    "activity",
+    "sleep",
+    "weekly_summary",
+    "risk_flags",
+    "dietitian_review"
+  ],
+  "previewDir": "exports/sheets_preview",
+  "notes": [
+    "V0.1 only generates local CSV/JSON previews under users/<userId>/exports/sheets_preview/.",
+    "Future Google Sheets integration will read these previews or be wired through src/modules/export_schema.js.",
+    "Looker Studio dashboards will later consume Sheets tabs."
+  ]
+}

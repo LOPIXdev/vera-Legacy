@@ -1,0 +1,356 @@
+/* VERA Bridge — Frontend styles (dashboard + onboarding form) */
+
+/* ---- Base ---- */
+.vera-dashboard,
+.vera-form-wrap,
+.vera-form-submitted {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 28px;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-sizing: border-box;
+}
+
+/* ---- Dashboard ---- */
+.vera-dashboard--locked {
+    text-align: center;
+    color: #718096;
+    padding: 32px 40px;
+}
+.vera-dashboard--locked p { margin: 0 0 18px; font-size: 1em; }
+
+.vera-dashboard__greeting {
+    margin: 0 0 4px;
+    font-size: 0.9em;
+    color: #718096;
+}
+.vera-dashboard__title {
+    font-size: 1.35em;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0 0 12px;
+}
+.vera-dashboard__header { margin-bottom: 20px; }
+
+.vera-dashboard__cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+.vera-dashboard__card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 16px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    background: #f7fafc;
+}
+.vera-dashboard__card--locked {
+    background: #f7fafc;
+    border-color: #cbd5e0;
+    opacity: 0.85;
+}
+.vera-dashboard__card-label {
+    font-weight: 600;
+    font-size: 0.75em;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #4a5568;
+}
+.vera-dashboard__card-status { font-size: 0.88em; color: #2d3748; }
+.vera-dashboard__card-lock { font-size: 0.8em; color: #a0aec0; }
+
+.vera-dashboard__cta { margin-top: 20px; }
+
+/* ---- Notices (dashboard + form) ---- */
+.vera-dashboard__notice,
+.vera-form-notice {
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+}
+.vera-dashboard__notice p,
+.vera-form-notice p { margin: 0; font-size: 0.9em; line-height: 1.55; }
+.vera-form-notice ul { margin: 0; padding-left: 20px; font-size: 0.9em; }
+.vera-form-notice li { margin-bottom: 4px; }
+
+.vera-dashboard__notice--info,
+.vera-form-notice--info    { background: #ebf8ff; border: 1px solid #90cdf4; color: #2c5282; }
+.vera-dashboard__notice--waiting { background: #fffbeb; border: 1px solid #f6e05e; color: #744210; }
+.vera-dashboard__notice--progress { background: #faf5ff; border: 1px solid #b794f4; color: #44337a; }
+.vera-dashboard__notice--success,
+.vera-form-notice--success { background: #f0fff4; border: 1px solid #68d391; color: #22543d; }
+.vera-dashboard__notice--error,
+.vera-form-notice--error   { background: #fff5f5; border: 1px solid #fc8181; color: #742a2a; }
+.vera-dashboard__notice--muted { background: #f7fafc; border: 1px solid #cbd5e0; color: #718096; }
+.vera-form-notice--locked  { background: #f7fafc; border: 1px solid #cbd5e0; color: #4a5568; text-align: center; padding: 24px; }
+
+/* ---- Status badges ---- */
+.vera-badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 0.78em;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+.vera-badge--draft             { background: #edf2f7; color: #4a5568; }
+.vera-badge--submitted         { background: #ebf8ff; color: #2b6cb0; }
+.vera-badge--in_review         { background: #fefcbf; color: #744210; }
+.vera-badge--profile_preparing { background: #faf5ff; color: #553c9a; }
+.vera-badge--code_ready        { background: #f0fff4; color: #276749; }
+.vera-badge--rejected          { background: #fff5f5; color: #c53030; }
+.vera-badge--archived          { background: #f7fafc; color: #718096; }
+.vera-badge--pending           { background: #fff7df; color: #8b6200; }
+.vera-badge--pending_backend_validation { background: #fff7df; color: #8b6200; }
+.vera-badge--linked            { background: #e6fffa; color: #116b5c; }
+.vera-badge--unknown,
+.vera-badge--frozen,
+.vera-badge--expired_readonly  { background: #edf2f7; color: #4a5568; }
+.vera-badge--grace_period      { background: #ebf8ff; color: #2b6cb0; }
+.vera-badge--suspended         { background: #fff5f5; color: #c53030; }
+.vera-badge--trial_active,
+.vera-badge--paid_active       { background: #f0fff4; color: #276749; }
+.vera-badge--no_access,
+.vera-badge--unlinked          { background: #fff5f5; color: #c53030; }
+
+/* ---- Onboarding form ---- */
+.vera-form { max-width: 100%; }
+
+.vera-form__section-title {
+    font-size: 1.05em;
+    font-weight: 700;
+    color: #2d3748;
+    margin: 24px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #e2e8f0;
+}
+.vera-form__section-title:first-child { margin-top: 0; }
+
+.vera-form__row { margin-bottom: 18px; }
+
+.vera-form__row--cols2,
+.vera-form__row--cols3 {
+    display: grid;
+    gap: 14px;
+}
+.vera-form__row--cols2 { grid-template-columns: 1fr 1fr; }
+.vera-form__row--cols3 { grid-template-columns: 1fr 1fr 1fr; }
+
+@media (max-width: 520px) {
+    .vera-form__row--cols2,
+    .vera-form__row--cols3 { grid-template-columns: 1fr; }
+}
+
+.vera-form__label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.88em;
+    color: #4a5568;
+    margin-bottom: 5px;
+}
+.vera-form__required { color: #e53e3e; }
+
+.vera-form__input,
+.vera-form__select,
+.vera-form__textarea {
+    width: 100%;
+    padding: 8px 11px;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font-size: 0.95em;
+    color: #2d3748;
+    background: #fff;
+    box-sizing: border-box;
+    transition: border-color 0.15s;
+}
+.vera-form__input:focus,
+.vera-form__select:focus,
+.vera-form__textarea:focus {
+    outline: none;
+    border-color: #63b3ed;
+    box-shadow: 0 0 0 3px rgba(99,179,237,0.25);
+}
+
+.vera-form__hint {
+    display: block;
+    font-size: 0.8em;
+    color: #718096;
+    margin-top: 4px;
+}
+
+.vera-form__radio-group { display: flex; gap: 20px; flex-wrap: wrap; padding-top: 4px; }
+.vera-form__radio-label { font-size: 0.92em; color: #2d3748; cursor: pointer; display: flex; align-items: center; gap: 5px; }
+
+.vera-form__row--consent .vera-form__checkbox-label {
+    font-size: 0.9em;
+    color: #4a5568;
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.5;
+}
+.vera-form__row--consent input[type="checkbox"] { margin-top: 3px; flex-shrink: 0; }
+
+.vera-form__row--submit { margin-top: 24px; }
+.vera-form__submit {
+    display: inline-block;
+    padding: 10px 28px;
+    background: #3182ce;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+.vera-form__submit:hover { background: #2b6cb0; }
+
+/* ---- Buttons ---- */
+.vera-btn {
+    display: inline-block;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 0.92em;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+    border: 2px solid transparent;
+    white-space: nowrap;
+    margin: 4px 6px 4px 0;
+}
+.vera-btn--primary {
+    background: #3182ce;
+    color: #fff;
+    border-color: #3182ce;
+}
+.vera-btn--primary:hover,
+.vera-btn--primary:focus {
+    background: #2b6cb0;
+    border-color: #2b6cb0;
+    color: #fff;
+    text-decoration: none;
+}
+.vera-btn--outline {
+    background: transparent;
+    color: #3182ce;
+    border-color: #3182ce;
+}
+.vera-btn--outline:hover,
+.vera-btn--outline:focus {
+    background: #ebf8ff;
+    color: #2b6cb0;
+    border-color: #2b6cb0;
+    text-decoration: none;
+}
+
+/* ---- Login box ---- */
+.vera-login-box {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 32px;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-sizing: border-box;
+    text-align: center;
+}
+.vera-login-box__title {
+    font-size: 1.3em;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0 0 16px;
+}
+.vera-login-box__desc {
+    margin-bottom: 24px;
+}
+.vera-login-box__desc p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #4a5568;
+    line-height: 1.6;
+}
+.vera-login-box--loggedin .vera-login-box__desc {
+    margin-bottom: 20px;
+}
+.vera-login-box__actions {
+    margin-bottom: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+.vera-login-box__notice {
+    margin-top: 12px;
+    padding: 10px 16px;
+    background: #f7fafc;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+}
+.vera-login-box__notice p {
+    margin: 0;
+    font-size: 0.82em;
+    color: #718096;
+}
+.vera-login-box--loggedin {
+    text-align: left;
+}
+.vera-login-box__status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+.vera-login-box__name {
+    font-weight: 600;
+    color: #2d3748;
+    font-size: 0.95em;
+}
+.vera-login-box--loggedin .vera-login-box__actions {
+    justify-content: flex-start;
+}
+
+/* ---- Form notice locked (with button) ---- */
+.vera-form-notice--locked {
+    text-align: center;
+    padding: 32px 24px;
+}
+.vera-form-notice--locked p { margin: 0 0 18px; }
+.vera-form-notice--locked .vera-btn { margin-top: 4px; }
+
+/* ---- Submitted summary ---- */
+.vera-summary-table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+.vera-summary-table th {
+    text-align: left;
+    width: 200px;
+    padding: 7px 10px;
+    background: #f7fafc;
+    font-size: 0.85em;
+    font-weight: 600;
+    color: #4a5568;
+    border-bottom: 1px solid #e2e8f0;
+}
+.vera-summary-table td {
+    padding: 7px 10px;
+    font-size: 0.9em;
+    color: #2d3748;
+    border-bottom: 1px solid #e2e8f0;
+}
+.vera-form-note {
+    font-size: 0.82em;
+    color: #718096;
+    margin-top: 14px;
+    font-style: italic;
+}

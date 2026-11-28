@@ -1,0 +1,208 @@
+{
+  "yumurta": {
+    "kcal_per_unit": 70,
+    "protein_g": 6,
+    "carbs_g": 0.5,
+    "fat_g": 5,
+    "unit": "adet",
+    "grams_per_unit": 50,
+    "aliases": ["yumurta", "egg"]
+  },
+  "ekmek_dilim": {
+    "kcal_per_unit": 80,
+    "protein_g": 3,
+    "carbs_g": 15,
+    "fat_g": 1,
+    "unit": "dilim",
+    "grams_per_unit": 30,
+    "aliases": ["ekmek", "dilim ekmek", "bread"]
+  },
+  "tavuk_gogus_100g": {
+    "kcal_per_unit": 165,
+    "protein_g": 31,
+    "carbs_g": 0,
+    "fat_g": 3.6,
+    "unit": "100g",
+    "grams_per_unit": 100,
+    "aliases": ["tavuk", "tavuk gogus", "tavuk göğüs", "chicken"]
+  },
+  "pilav_kase": {
+    "kcal_per_unit": 200,
+    "protein_g": 4,
+    "carbs_g": 42,
+    "fat_g": 1,
+    "unit": "kase",
+    "grams_per_unit": 180,
+    "aliases": ["pilav", "pilav kase", "rice"]
+  },
+  "yogurt_kase": {
+    "kcal_per_unit": 60,
+    "protein_g": 4,
+    "carbs_g": 4.7,
+    "fat_g": 3.3,
+    "unit": "100g",
+    "grams_per_unit": 100,
+    "grams_by_unit": {
+      "kase": 180
+    },
+    "aliases": ["yogurt", "yoğurt", "kase yogurt", "kase yoğurt", "yoghurt"]
+  },
+  "muz_adet": {
+    "kcal_per_unit": 90,
+    "protein_g": 1.1,
+    "carbs_g": 23,
+    "fat_g": 0.3,
+    "unit": "adet",
+    "grams_per_unit": 120,
+    "aliases": ["muz", "banana"]
+  },
+  "elma_adet": {
+    "kcal_per_unit": 80,
+    "protein_g": 0.4,
+    "carbs_g": 21,
+    "fat_g": 0.2,
+    "unit": "adet",
+    "grams_per_unit": 150,
+    "aliases": ["elma", "apple"]
+  },
+  "mandalina_adet": {
+    "kcal_per_unit": 45,
+    "protein_g": 0.7,
+    "carbs_g": 11,
+    "fat_g": 0.2,
+    "unit": "adet",
+    "grams_per_unit": 90,
+    "aliases": ["mandalina", "tangerine", "clementine"]
+  },
+  "ceviz_porsiyon": {
+    "kcal_per_unit": 180,
+    "protein_g": 4.5,
+    "carbs_g": 4,
+    "fat_g": 18,
+    "unit": "avuç",
+    "grams_per_unit": 30,
+    "grams_by_unit": {
+      "porsiyon": 30
+    },
+    "aliases": ["ceviz", "ceviz ici", "ceviz içi", "walnut"]
+  },
+  "peynir_100g": {
+    "kcal_per_unit": 280,
+    "protein_g": 17,
+    "carbs_g": 3,
+    "fat_g": 21,
+    "unit": "100g",
+    "grams_per_unit": 100,
+    "grams_by_unit": {
+      "dilim": 30
+    },
+    "aliases": ["peynir", "beyaz peynir", "cheese"]
+  },
+  "kahve_fincan": {
+    "kcal_per_unit": 5,
+    "protein_g": 0.3,
+    "carbs_g": 0.7,
+    "fat_g": 0.1,
+    "unit": "fincan",
+    "grams_per_unit": 90,
+    "aliases": ["kahve", "turk kahvesi", "türk kahvesi", "filtre kahve", "coffee"]
+  },
+  "pizza_dilim": {
+    "kcal_per_unit": 285,
+    "protein_g": 12,
+    "carbs_g": 33,
+    "fat_g": 11,
+    "unit": "dilim",
+    "grams_per_unit": 120,
+    "aliases": ["pizza"]
+  },
+  "mercimek_corbasi_kase": {
+    "kcal_per_unit": 160,
+    "protein_g": 8,
+    "carbs_g": 24,
+    "fat_g": 3,
+    "unit": "kase",
+    "grams_per_unit": 250,
+    "aliases": ["mercimek çorbası", "mercimek corbasi"]
+  },
+  "ayran_bardak": {
+    "kcal_per_unit": 70,
+    "protein_g": 4,
+    "carbs_g": 6,
+    "fat_g": 3,
+    "unit": "bardak",
+    "grams_per_unit": 200,
+    "aliases": ["ayran"]
+  },
+  "menemen_porsiyon": {
+    "kcal_per_unit": 260,
+    "protein_g": 13,
+    "carbs_g": 7,
+    "fat_g": 20,
+    "unit": "porsiyon",
+    "grams_per_unit": 220,
+    "aliases": ["menemen"]
+  },
+  "lahmacun_adet": {
+    "kcal_per_unit": 420,
+    "protein_g": 18,
+    "carbs_g": 45,
+    "fat_g": 18,
+    "unit": "adet",
+    "grams_per_unit": 180,
+    "aliases": ["lahmacun"]
+  },
+  "manti_porsiyon": {
+    "kcal_per_unit": 430,
+    "protein_g": 16,
+    "carbs_g": 55,
+    "fat_g": 16,
+    "unit": "porsiyon",
+    "grams_per_unit": 250,
+    "aliases": ["mantı", "manti"]
+  },
+  "cips_paket": {
+    "kcal_per_unit": 270,
+    "protein_g": 3,
+    "carbs_g": 27,
+    "fat_g": 17,
+    "unit": "paket",
+    "grams_per_unit": 50,
+    "aliases": ["cips", "çips", "patates cipsi"]
+  },
+  "makarna_porsiyon": {
+    "kcal_per_unit": 320,
+    "protein_g": 11,
+    "carbs_g": 63,
+    "fat_g": 2,
+    "unit": "porsiyon",
+    "grams_per_unit": 220,
+    "aliases": ["makarna"]
+  },
+  "tavuk_doner_durum": {
+    "kcal_per_unit": 520,
+    "protein_g": 30,
+    "carbs_g": 48,
+    "fat_g": 22,
+    "unit": "adet",
+    "grams_per_unit": 260,
+    "aliases": ["tavuk döner dürüm", "tavuk doner durum", "tavuk döner durum", "tavuk doner dürüm"]
+  },
+  "kuru_fasulye_pilav_tabak": {
+    "kcal_per_unit": 460,
+    "protein_g": 18,
+    "carbs_g": 72,
+    "fat_g": 10,
+    "unit": "tabak",
+    "grams_per_unit": 350,
+    "aliases": ["kuru fasulye pilav", "kuru fasulye ve pilav"]
+  },
+  "hamburger": {
+    "kcal_per_unit": 550,
+    "protein_g": 28,
+    "carbs_g": 40,
+    "fat_g": 28,
+    "unit": "adet",
+    "aliases": ["hamburger", "burger"]
+  }
+}

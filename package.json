@@ -1,0 +1,20 @@
+{
+  "name": "vera",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VERA V0.1 Core Scaffold — channel-independent local core for personal nutrition, weight, activity, sleep, and habit tracking.",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "demo": "node scripts/run_demo.js",
+    "whatsapp-demo": "node scripts/whatsapp_adapter_demo.js",
+    "meal:lifecycle-demo": "node scripts/meal_lifecycle_demo.js",
+    "report:quality-demo": "node scripts/report_quality_demo.js",
+    "scenario:contracts": "node scripts/scenario_contract_runner.js"
+  },
+  "dependencies": {
+    "langsmith": "^0.7.1"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "From": "whatsapp:+12025550131",
+  "To": "whatsapp:+12025550102",
+  "Body": "DEMO-0000",
+  "MessageSid": "SM_TEST_UNLINKED_001",
+  "SmsMessageSid": "SM_TEST_UNLINKED_001",
+  "ProfileName": "Fixture New User",
+  "WaId": "12025550131",
+  "NumMedia": "0",
+  "AccountSid": "ACXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+}

@@ -1,0 +1,13 @@
+{
+  "From": "whatsapp:+12025550115",
+  "To": "whatsapp:+12025550102",
+  "Body": "yemek resmi",
+  "MessageSid": "SM_TEST_IMAGE_001",
+  "SmsMessageSid": "SM_TEST_IMAGE_001",
+  "ProfileName": "Demo User",
+  "WaId": "12025550115",
+  "NumMedia": "1",
+  "MediaUrl0": "https://media.example.invalid/meal.jpg",
+  "MediaContentType0": "image/jpeg",
+  "AccountSid": "ACXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+}
