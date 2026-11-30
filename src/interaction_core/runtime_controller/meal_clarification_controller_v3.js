@@ -612,14 +612,28 @@ function handleMealClarificationControllerV3(context, options) {
   const semanticClass = normalizeText(classification && classification.semanticClass) || 'non_answer';
   const pendingSummary = summarizePending(ctx);
   const currentDraftState = summarizeMealClarificationDraftState(getMealDraftFromQuestion(activeQuestion) || {});
-  const repairedAssumptionDraftState = buildAssumptionRepairQuantityDraftState(ctx, activeQuestion, classification);
-  const mergedDraftState = repairedAssumptionDraftState || buildLifecycleDraft(activeQuestion, classification, getInputText(ctx));
-  const inputMealIdentity = extractMealIdentityFromText(getInputText(ctx));
-  const expectedAnswerType = normalizeText(activeQuestion && activeQuestion.expectedAnswerType);
 
   result.semanticClass = semanticClass;
   result.blockedLegacyLoop = true;
   result.classification = cloneJson(classification);
+
+  // A zero portion can otherwise inherit the seed draft's positive calorie estimate.
+  if (EXPLICIT_QUANTITY_CLASSES.has(semanticClass)
+      && Number.isFinite(classification.normalizedValue)
+      && classification.normalizedValue <= 0) {
+    result.handled = true;
+    result.outcome = 'bounded_followup';
+    result.applyPlan = {
+      kind: 'bounded_followup',
+      questionText: buildBoundedQuestionText(activeQuestion, currentDraftState, 'ambiguous_quantity')
+    };
+    return result;
+  }
+
+  const repairedAssumptionDraftState = buildAssumptionRepairQuantityDraftState(ctx, activeQuestion, classification);
+  const mergedDraftState = repairedAssumptionDraftState || buildLifecycleDraft(activeQuestion, classification, getInputText(ctx));
+  const inputMealIdentity = extractMealIdentityFromText(getInputText(ctx));
+  const expectedAnswerType = normalizeText(activeQuestion && activeQuestion.expectedAnswerType);
 
   if (repairedAssumptionDraftState) {
     result.handled = true;
@@ -675,7 +689,9 @@ function handleMealClarificationControllerV3(context, options) {
   }
 
   if (semanticClass === 'confirm') {
-    if (pendingSummary.hasCompatiblePending && currentDraftState.readyForConfirmation) {
+    // The question draft may show a seed quantity while the pending estimate still needs clarification.
+    const explicitlyUnready = ctx.activePending?.raw?.semantic?.writeReady === false;
+    if (pendingSummary.hasCompatiblePending && currentDraftState.readyForConfirmation && !explicitlyUnready) {
       result.handled = true;
       result.outcome = 'confirm_forwarded';
       result.applyPlan = {
