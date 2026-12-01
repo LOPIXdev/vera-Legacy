@@ -38,14 +38,22 @@ function isLocalDirectory(dir) {
   return true;
 }
 
+function assertPlainDemoTree(dir) {
+  for (const name of fs.readdirSync(dir)) {
+    const child = path.join(dir, name);
+    const stat = fs.lstatSync(child);
+    if (stat.isFile()) continue;
+    if (!stat.isDirectory() || fs.realpathSync(child) !== child) {
+      throw new Error('Demo dizininde bağlantı veya özel dosya var. İşlem durduruldu.');
+    }
+    assertPlainDemoTree(child);
+  }
+}
+
 function removeDemoDirectory(runtime, dir) {
   if (path.dirname(dir) !== runtime) throw new Error('Demo çalışma dizini dışında silme yapılamaz.');
   if (!isLocalDirectory(dir)) return;
-  for (const entry of fs.readdirSync(dir, { recursive: true, withFileTypes: true })) {
-    if (!entry.isFile() && !entry.isDirectory()) {
-      throw new Error('Demo dizininde bağlantı veya özel dosya var. Sıfırlama durduruldu.');
-    }
-  }
+  assertPlainDemoTree(dir);
   fs.rmSync(dir, { recursive: true });
 }
 
@@ -53,6 +61,7 @@ function hasSession(session) {
   if (!isLocalDirectory(session)) return false;
   const marker = fs.lstatSync(path.join(session, SESSION_MARKER), { throwIfNoEntry: false });
   if (!marker?.isFile()) throw new Error('Bu klasör VERA demo oturumu olarak tanınmadı.');
+  assertPlainDemoTree(session);
   return true;
 }
 

@@ -11,6 +11,7 @@
     "demo": "node scripts/run_demo.js",
     "local": "node --permission --allow-fs-read=. --allow-fs-write=.vera-local-runtime --allow-fs-write=\".vera-local-runtime/*\" scripts/whatsapp_local.js",
     "test:local": "node --permission --allow-fs-read=. --allow-fs-write=.vera-local-test --allow-fs-write=\".vera-local-test/*\" scripts/whatsapp_local.test.js",
+    "test:lock": "node --permission --allow-fs-read=. --allow-fs-write=.vera-local-test --allow-fs-write=\".vera-local-test/*\" scripts/whatsapp_lock.test.js",
     "whatsapp-demo": "node scripts/whatsapp_adapter_demo.js",
     "meal:lifecycle-demo": "node scripts/meal_lifecycle_demo.js",
     "report:quality-demo": "node scripts/report_quality_demo.js",
